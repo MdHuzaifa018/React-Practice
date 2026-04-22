@@ -1,6 +1,8 @@
 // import { useState } from "react";
 
 import { useState } from "react";
+import { ModuleGraph } from "vite";
+
 
 // const App = () => {
 
@@ -27,6 +29,7 @@ import { useState } from "react";
 
 const App = () => {
   const [todos, settodos] = useState([
+    
     { id: 1, title: "Kamm Kar liya bhai", isCompleted: false },
   ]);
 
@@ -47,6 +50,7 @@ const [city, setcity] = useState("mumbai")
           type="text"
           placeholder="Enter task"
         />
+        
         <input
         checked = {Completed}
           onChange={(e) => 
@@ -55,24 +59,7 @@ const [city, setcity] = useState("mumbai")
           type="checkbox"
         />
         <br /> <br />
-        {/* <input
-        value="male"
-          onChange={(e) => 
-            setgender (e.target.value)
-          }
-          checked ={gender == "male" && true}
-          type="radio"
-        />
-        Male
-        <input
-        value="female"
-          onChange={(e) => 
-            setgender(e.target.value) 
-          }
-          checked ={gender== "female" && true}
-          type="radio"
-        /> */}
-        {/* Female */}
+       
         <br />
         <br />
         <select value={city} onChange={(e)=> setcity(e.target.value)}>
@@ -85,6 +72,7 @@ const [city, setcity] = useState("mumbai")
         <br />
         <button>Create Task</button>
       </form>
+       
     </div>
   );
 };
